@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Streamlit / secrets
+.streamlit/secrets.toml
+.env
+
+# Power BI (fichiers temporaires et cache local ; le .pbix reste versionné)
+*.pbix.tmp
+~$*
+*.abf
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Archive source (doublon des CSV de data/)
+data/archive.zip
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/

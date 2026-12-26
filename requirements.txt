@@ -1,0 +1,4 @@
+# Python 3.11 ou plus récent
+pandas>=2.2
+streamlit>=1.50
+plotly>=5.20
